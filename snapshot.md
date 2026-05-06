@@ -1,0 +1,233 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - link [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img
+    - img [ref=e7]
+  - generic [ref=e12]:
+    - img [ref=e13]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - heading "Grow with TikTok Shop" [level=1] [ref=e17]:
+            - generic [ref=e18]
+          - paragraph [ref=e19]: Partners provide professional e-commerce services to sellers and creators to help them thrive on TikTok Shop
+        - generic [ref=e20] [cursor=pointer]: Join now
+        - generic [ref=e21] [cursor=pointer]:
+          - paragraph [ref=e22]: Scroll down to learn more
+          - img [ref=e24]
+      - img [ref=e27]
+  - generic [ref=e30]:
+    - heading "What is TikTok Shop" [level=2] [ref=e31]:
+      - generic [ref=e32]:
+        - text: What is
+        - generic [ref=e33]: TikTok Shop
+    - paragraph [ref=e34]: TikTok Shop is a new way for sellers to showcase and sell their products directly on TikTok. TikTok Shop Partner Center is designed for developers, talent agencies, and service partners to build your business, expand your revenue opportunities, and engage with sellers and creators.
+    - generic [ref=e36]:
+      - img [ref=e40] [cursor=pointer]
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - img [ref=e43]
+          - generic [ref=e44]:
+            - generic [ref=e45]: Become a Developer
+            - generic [ref=e46]: Build apps and grow alongside creators and sellers
+        - generic [ref=e47]:
+          - img [ref=e48]
+          - generic [ref=e49]:
+            - generic [ref=e50]: Become an Agency Partner
+            - generic [ref=e51]: Foster the development of and deliver long-term value to creators
+        - generic [ref=e52]:
+          - img [ref=e53]
+          - generic [ref=e54]:
+            - generic [ref=e55]: Become a Service Partner
+            - generic [ref=e56]: Provide professional services to help sellers thrive
+  - generic [ref=e59]:
+    - heading "TikTok Shop Partner Center gives you access to:" [level=2] [ref=e60]
+    - generic [ref=e62]:
+      - generic [ref=e63]:
+        - img "ttspc_portal_what_func_module_map_1" [ref=e64]
+        - paragraph [ref=e66]: Seller support tools
+      - generic [ref=e67]:
+        - img "ttspc_portal_what_func_module_map_2" [ref=e68]
+        - paragraph [ref=e70]: API and app solution guidance
+      - generic [ref=e71]:
+        - img "ttspc_portal_what_func_module_map_3" [ref=e72]
+        - paragraph [ref=e74]: Creator management tools
+      - generic [ref=e75]:
+        - img "ttspc_portal_what_func_module_map_4" [ref=e76]
+        - paragraph [ref=e78]: Technical support
+      - generic [ref=e79]:
+        - img "ttspc_portal_what_func_module_map_5" [ref=e80]
+        - paragraph [ref=e82]: Affiliate partner tools
+  - generic [ref=e85]:
+    - heading "TikTok Shop for you" [level=2] [ref=e86]
+    - generic [ref=e87]:
+      - generic [ref=e88]:
+        - generic [ref=e89]: TikTok Shop for
+        - generic [ref=e90]:
+          - generic [ref=e92] [cursor=pointer]: Developers
+          - generic [ref=e94] [cursor=pointer]: Service Partners
+          - generic [ref=e96] [cursor=pointer]: Creator Agencies
+          - generic [ref=e98] [cursor=pointer]: Affiliate Partners
+      - generic [ref=e99]:
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - generic [ref=e103]: Developers
+            - generic [ref=e104]: Are you a developer? Whether you're building a connector app, a customer service tool, or something new, tech partners and developers can reach a built-in audience of sellers looking for ways to streamline and grow their business.
+            - generic [ref=e105]: "On Partner Center, developers can:"
+            - list [ref=e106]
+            - generic [ref=e111]
+            - link "Join now" [ref=e113] [cursor=pointer]:
+              - /url: https://partner-sso.tiktok.com/account/sign-up?from=ttspc_portal&local_id=localID_Portal_33569180_1777953622647
+          - img [ref=e117]
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - generic [ref=e121]: Service Partners
+            - generic [ref=e122]: Consider yourself an e-commerce expert? TikTok Shop Service Partners (TSP) help provide services to support shop operations, affiliate/creator strategy, short video or LIVE content production, and paid media.
+            - generic [ref=e123]: "Service Partners can:"
+            - list [ref=e124]
+            - link "Join now" [ref=e129] [cursor=pointer]:
+              - /url: https://partner-sso.tiktok.com/account/sign-up?from=ttspc_portal&local_id=localID_Portal_33569180_1777953622647
+          - img [ref=e133]
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - generic [ref=e137]: Creator Agencies
+            - generic [ref=e138]: Are you an agency that works with creators 1:1 to maximize their TikTok Shop business? From talent management to live-focused support, agency partners are critical to helping creators succeed on TikTok Shop.
+            - generic [ref=e139]: "Approved Creator Agency Partners unlock:"
+            - list [ref=e140]
+            - link "Join now" [ref=e145] [cursor=pointer]:
+              - /url: https://partner-sso.tiktok.com/account/sign-up?from=ttspc_portal&local_id=localID_Portal_33569180_1777953622647
+          - img [ref=e149]
+        - generic [ref=e151]:
+          - generic [ref=e152]:
+            - generic [ref=e153]: Affiliate Partners
+            - generic [ref=e154]: Interested in creating and managing affiliate campaigns for sellers? Affiliate partners execute on behalf of sellers, and focus on finding relevant creators for a campaign, engaging the creators to participate, and managing their commission payments.
+            - generic [ref=e155]: "Approved Affiliate Partners can:"
+            - list [ref=e156]
+            - link "Join now" [ref=e162] [cursor=pointer]:
+              - /url: https://partner-sso.tiktok.com/account/sign-up?from=ttspc_portal&local_id=localID_Portal_33569180_1777953622647
+          - img [ref=e166]
+  - generic [ref=e169]:
+    - heading "Partner testimonials" [level=2] [ref=e170]
+    - generic [ref=e172]:
+      - img [ref=e173] [cursor=pointer]
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - generic [ref=e179]: "\"Since our launch, our monthly revenue has been steadily climbing at an impressive rate.\""
+          - generic [ref=e180]: "-- Anson Pan -- US operations, ShoppeDance (App)"
+        - generic [ref=e181]:
+          - generic [ref=e182]: "\"The partnership between AfterShip and TikTok Shop has been a true collaborative effort. We have invested in developing products that help sellers scale on this new and exciting channel, and it's been such a pleasure to work with the TikTok Shop team to get sellers live and selling as soon as possible.\""
+          - generic [ref=e183]: "-- Greg Bauman -- Global Platform Partnerships, AfterShip (App)"
+        - generic [ref=e184]:
+          - generic [ref=e185]: "\"Pipe17 empowers brands to launch faster on TikTok Shop, sell more, and keep more of their margin by reducing operational costs. We see the massive opportunity this channel brings and have invested heavily in being the enterprise integration technology of choice for brands looking to scale.\""
+          - generic [ref=e186]: "-- John Shao -- Co-Founder & Head of Customer Success, Pipe17 (App)"
+      - img [ref=e187] [cursor=pointer]
+  - generic [ref=e196]:
+    - heading "Start your journey with TikTok Shop" [level=2] [ref=e197]:
+      - text: Start your journey with
+      - generic [ref=e198]: TikTok Shop
+    - generic [ref=e199]:
+      - generic [ref=e200]:
+        - generic [ref=e201]:
+          - generic [ref=e202]: Step 1
+          - paragraph [ref=e203]: Register in Partner Center to get connected
+        - generic [ref=e205]:
+          - generic [ref=e206]: Step 2
+          - paragraph [ref=e207]: "Select your market and business category:"
+          - list [ref=e208]:
+            - listitem [ref=e209]
+            - listitem [ref=e211]
+            - listitem [ref=e213]
+            - listitem [ref=e215]
+        - generic [ref=e219]:
+          - generic [ref=e220]: Step 3
+          - paragraph [ref=e221]: Submit your partner registration
+      - img [ref=e224]
+  - generic [ref=e227]:
+    - heading "Join TikTok Shop Partner Center" [level=2] [ref=e228]
+    - generic [ref=e229]:
+      - button "Get started" [ref=e230] [cursor=pointer]
+      - button "Learn more" [ref=e231] [cursor=pointer]:
+        - generic [ref=e232]:
+          - text: Learn more
+          - img [ref=e233]
+  - contentinfo [ref=e235]:
+    - generic [ref=e237]:
+      - generic [ref=e238]:
+        - generic [ref=e239]:
+          - generic [ref=e240]:
+            - generic [ref=e241]: TikTok Shop
+            - link "United Kingdom" [ref=e242] [cursor=pointer]:
+              - /url: https://shop.tiktok.com/business/en?from=from_parent_mindnote&lang=id-ID
+            - link "Indonesia" [ref=e243] [cursor=pointer]:
+              - /url: https://shop-id.tokopedia.com/business/id?from=from_parent_mindnote&lang=id-ID
+            - link "Malaysia" [ref=e244] [cursor=pointer]:
+              - /url: https://seller-my.tiktok.com?from=from_parent_mindnote
+            - link "Vietnam" [ref=e245] [cursor=pointer]:
+              - /url: https://seller-vn.tiktok.com?from=from_parent_mindnote
+            - link "Thailand" [ref=e246] [cursor=pointer]:
+              - /url: https://seller-th.tiktok.com/account/register
+            - link "Philippines" [ref=e247] [cursor=pointer]:
+              - /url: https://seller-ph.tiktok.com?from=from_parent_mindnote
+            - link "Singapore" [ref=e248] [cursor=pointer]:
+              - /url: https://seller-vn.tiktok.com/account/register
+            - link "United States" [ref=e249] [cursor=pointer]:
+              - /url: https://shop.tiktok.com/business/us
+            - link "Cross-border" [ref=e250] [cursor=pointer]:
+              - /url: https://seller.tiktokglobalshop.com/business/zh/partner?from=from_parent_mindnote
+          - generic [ref=e251]:
+            - generic [ref=e252]: TikTok Shop App Store
+            - link "United Kingdom" [ref=e253] [cursor=pointer]:
+              - /url: https://seller-uk.tiktok.com/services/market
+            - link "Indonesia" [ref=e254] [cursor=pointer]:
+              - /url: https://seller-id.tokopedia.com/services/market
+            - link "Malaysia" [ref=e255] [cursor=pointer]:
+              - /url: https://seller-my.tiktok.com/services/market
+            - link "Vietnam" [ref=e256] [cursor=pointer]:
+              - /url: https://seller-vn.tiktok.com/services/market
+            - link "Thailand" [ref=e257] [cursor=pointer]:
+              - /url: https://seller-th.tiktok.com/services/market
+            - link "Philippines" [ref=e258] [cursor=pointer]:
+              - /url: https://seller-ph.tiktok.com/services/market
+            - link "Singapore" [ref=e259] [cursor=pointer]:
+              - /url: https://seller-sg.tiktok.com/services/market
+            - link "Cross-border" [ref=e260] [cursor=pointer]:
+              - /url: https://seller.tiktokglobalshop.com/services/market
+          - generic [ref=e261]:
+            - generic [ref=e262]: TSP Partner Portal
+            - link "United Kingdom" [ref=e263] [cursor=pointer]:
+              - /url: https://marketplace.tiktokshops.eu/gb/tsp?shop_region=GB&seller_type=2
+            - link "Malaysia" [ref=e264] [cursor=pointer]:
+              - /url: https://marketplace.tiktokshop.com/my/tsp?shop_region=MY&seller_type=2
+            - link "Vietnam" [ref=e265] [cursor=pointer]:
+              - /url: https://marketplace.tiktokshop.com/vn/tsp?shop_region=VN&seller_type=2
+            - link "Thailand" [ref=e266] [cursor=pointer]:
+              - /url: https://marketplace.tiktokshop.com/th/tsp?shop_region=TH&seller_type=2
+            - link "Philippines" [ref=e267] [cursor=pointer]:
+              - /url: https://marketplace.tiktokshop.com/ph/tsp?shop_region=PH&seller_type=2
+            - link "Singapore" [ref=e268] [cursor=pointer]:
+              - /url: https://marketplace.tiktokshop.com/sg/tsp?shop_region=SG&seller_type=2
+            - link "United States" [ref=e269] [cursor=pointer]:
+              - /url: https://marketplace.tiktokshops.us/us/tsp?shop_region=US&seller_type=2
+            - link "Cross-border" [ref=e270] [cursor=pointer]:
+              - /url: https://marketplace.tiktokshops.us/gs-us/tsp?shop_region=US&seller_type=1
+          - generic [ref=e271]:
+            - generic [ref=e272]: Resources
+            - link "Documentation" [ref=e273] [cursor=pointer]:
+              - /url: /docv2/page/64ec52c993f5dc028ee91e4c
+            - link "Changelog" [ref=e274] [cursor=pointer]:
+              - /url: /docv2/changelog
+            - link "Discord for developers" [ref=e275] [cursor=pointer]:
+              - /url: https://www.discord.gg/dev4tiktokshop
+            - link "Blog" [ref=e276] [cursor=pointer]:
+              - /url: https://developers.tiktok.com/blogs/
+        - link [ref=e280] [cursor=pointer]:
+          - /url: https://partner.tiktokshop.com/
+          - img [ref=e281]
+      - generic [ref=e283]:
+        - generic [ref=e284]: © 2026 TikTok. All rights reserved
+        - generic [ref=e285]:
+          - link "Privacy" [ref=e286] [cursor=pointer]:
+            - /url: /docv2/page/261098
+          - link "Cookie Policy" [ref=e287] [cursor=pointer]:
+            - /url: https://www.tiktok.com/legal/cookie-policy?lang=en

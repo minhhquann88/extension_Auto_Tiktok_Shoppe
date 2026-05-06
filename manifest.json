@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Shop Creator Auto Add",
+  "version": "1.0.0",
+  "description": "Automate adding creators on TikTok Shop Partner portal from CSV.",
+  "permissions": ["activeTab", "scripting", "tabs", "storage"],
+  "host_permissions": ["https://partner.tiktokshop.com/*"],
+  "action": {
+    "default_title": "TikTok Shop Automation",
+    "default_popup": "popup/popup.html"
+  },
+  "icons": {
+    "16": "icons/icon.png",
+    "32": "icons/icon.png",
+    "48": "icons/icon.png",
+    "128": "icons/icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://partner.tiktokshop.com/*"],
+      "js": [
+        "content/constants.js",
+        "content/utils.js",
+        "content/open-add-creator.js",
+        "content/fill-username.js",
+        "content/fill-expiry-date.js",
+        "content/tick-checkbox.js",
+        "content/submit-creator.js",
+        "content/wait-result.js",
+        "content/close-current-form.js",
+        "content/add-creator-flow.js",
+        "content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

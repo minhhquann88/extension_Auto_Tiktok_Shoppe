@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 380px;
+  background: #f6f8fc;
+  color: #111827;
+}
+
+.container {
+  padding: 14px;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+
+#csvFile {
+  display: none;
+}
+
+.file-button {
+  display: inline-block;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.file-button:hover {
+  background: #1f2937;
+}
+
+.muted {
+  margin: 10px 0;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: #0ea5e9;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+button.danger:disabled {
+  background: #9ca3af;
+}
+
+button.secondary {
+  margin-top: 8px;
+  background: #374151;
+}
+
+button.secondary:hover {
+  background: #1f2937;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.progress {
+  margin-top: 12px;
+}
+
+.current {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+
+.status-log {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  height: 210px;
+  overflow-y: auto;
+}
+
+.status-log li {
+  padding: 8px;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.status-log li:last-child {
+  border-bottom: none;
+}
+
+.summary {
+  margin: 10px 0 0;
+  font-weight: 700;
+  font-size: 13px;
+}

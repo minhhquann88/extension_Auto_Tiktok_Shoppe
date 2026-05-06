@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TikTok Shop Automation</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>TikTok Shop Automation</h1>
+
+      <label class="file-button" for="csvFile">Chọn file CSV</label>
+      <input id="csvFile" type="file" accept=".csv,text/csv" />
+
+      <p id="fileInfo" class="muted">Chưa chọn file.</p>
+
+      <div class="actions">
+        <button id="startBtn" disabled>Chạy</button>
+        <button id="stopBtn" class="danger" disabled>Dừng</button>
+      </div>
+      <button id="exportErrorsBtn" class="secondary" disabled>Export CSV</button>
+      <button id="resetBtn" class="secondary">Reset</button>
+
+      <section class="progress">
+        <p id="currentRow" class="current">Đang chờ dữ liệu...</p>
+        <ul id="statusLog" class="status-log" aria-live="polite"></ul>
+        <p id="summary" class="summary"></p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
